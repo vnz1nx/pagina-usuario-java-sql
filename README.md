@@ -2,6 +2,11 @@
 
 ![Preview de pagina-usuario-java-sql](./docs/preview.png)
 
+| Listagem CRUD & Busca Filtrada | Histórico de Atividades & Schema SQL |
+| :---: | :---: |
+| ![Listagem CRUD & Busca Filtrada](./docs/preview-2.png) | ![Histórico de Atividades & Schema SQL](./docs/preview-3.png) |
+
+
 Aplicação web em **Java (Servlets/JSP)** integrada ao banco relacional **H2** via **JDBC**, com autenticação, operações CRUD completas, busca filtrada e trilha de histórico de atividades por usuário.
 
 ## O que é

@@ -1,5 +1,7 @@
 # Sistema Web de Gestão de Usuários e Atividades (Java + SQL)
 
+![Preview de pagina-usuario-java-sql](./docs/preview.png)
+
 Aplicação web em **Java (Servlets/JSP)** integrada ao banco relacional **H2** via **JDBC**, com autenticação, operações CRUD completas, busca filtrada e trilha de histórico de atividades por usuário.
 
 ## O que é
@@ -65,3 +67,9 @@ src/main/java/
 src/main/webapp/       # Páginas JSP, Bootstrap, web.xml e libs JAR
 SQL.txt                # Script DDL das tabelas usuario e atividades
 ```
+
+## Decisões Técnicas & Aprendizados
+
+- **Integridade referencial no banco (`ON DELETE CASCADE`):** delegar a exclusão em cascata do histórico de atividades à chave estrangeira no banco relacional garante consistência mesmo fora da camada de aplicação.
+- **JDBC puro com separação MVC (`Conexao/`, `InsercaoServlet/`, `Usuario/`):** construir o fluxo sem ORM/frameworks permitiu dominar o ciclo real de requisições HTTP em Servlets, gerenciamento de conexões e consultas SQL parametrizadas.
+- **Higiene de repositório Java:** pasta `build/` (`.class` compilados) removida do versionamento e protegida via `.gitignore`.
